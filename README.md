@@ -1,5 +1,7 @@
 # Tactile Vault（精密硬件）
 
+**[在线体验此主题](https://2fa-themes.pages.dev/#tactile-vault)**
+
 [wuzf/2fa](https://github.com/wuzf/2fa) 的独立完整前端主题包（`themeApiVersion: 2`，`kind: "app"`，`sdkApiVersion: 1`），需要 2FA `2.0.0+`。
 
 ![Tactile Vault 预览](preview.webp)
